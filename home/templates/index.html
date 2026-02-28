@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background: #222;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        nav a:hover {
+            color: #00adb5;
+        }
+
+        section {
+            padding: 40px 10%;
+        }
+
+        .about, .projects, .contact {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            color: #00adb5;
+        }
+
+        .project-card {
+            background: white;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #00adb5;
+            border: none;
+            color: white;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #007b80;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Prabjan Bhandari</h1>
+    <p>Computer Science Student | Web Developer</p>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+        Hello! I am a Computer Science student passionate about AI, Web Development,
+        and Software Engineering. I enjoy building modern web applications.
+    </p>
+</section>
+
+<section id="projects" class="projects">
+    <h2>My Projects</h2>
+
+    <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>A simple personal portfolio website using HTML and CSS.</p>
+    </div>
+
+    <div class="project-card">
+        <h3>AI Chatbot</h3>
+        <p>A chatbot built using Python and FastAPI.</p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>Email: prabjan@example.com</p>
+    <button>Send Message</button>
+</section>
+
+<footer>
+    <p>© 2026 Prabjan Bhandari | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
